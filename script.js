@@ -644,7 +644,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const img = document.createElement("img");
 
-    img.src = `images/Logo-Design/${i}.png`;
+    img.src = `images/logo-Design/${i}.png`;
     img.alt = `Logo design ${i}`;
     img.loading = "lazy";
 
